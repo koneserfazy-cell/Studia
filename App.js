@@ -2,7 +2,7 @@ import React from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity, FlatList, SafeAreaView } from 'react-native';
 import { MaterialCommunityIcons } from '@expo/vector-icons';
 
-const HomeScreen = ({ navigation }) => {
+const App = () => {
   const [selectedSubject, setSelectedSubject] = React.useState(null);
 
   const subjects = [
@@ -209,4 +209,4 @@ const styles = StyleSheet.create({
   },
 });
 
-export default HomeScreen;
+export default App;
